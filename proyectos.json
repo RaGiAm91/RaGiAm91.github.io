@@ -1,0 +1,55 @@
+{
+    "proyectos": {
+        "java": [
+            {
+                "titulo": "Dungeon Quest",
+                "imagen": "dungeonquest.png",
+                "tecnologias": [
+                    "Java"
+                ],
+                "descripcion": "Juego de mazmorras en java con selector de dificultad y enemigos aleatorios.",
+                "github": "https://github.com/RaGiAm91/DungeonQuest.git"
+            }
+        ],
+        "laravel": [
+            {
+                "titulo": "Gimnasio",
+                "imagen": "gimnasio.png",
+                "tecnologias": [
+                    "Laravel","php"
+                ],
+                "descripcion": "Proyecto de web para un gimnasio.",
+                "github": "https://github.com/RaGiAm91/Gimnas.git"
+            },
+            {
+                "titulo": "Estudiants",
+                "imagen": "estudiants.png",
+                "tecnologias": [
+                    "Laravel","php"
+                ],
+                "descripcion": "Proyecto de lista de estudiantes.",
+                "github": "https://github.com/RaGiAm91/Estudiants.git"
+            },
+            {
+                "titulo": "Lista-compra",
+                "imagen": "lista-compra.png",
+                "tecnologias": [
+                    "Laravel","php"
+                ],
+                "descripcion": "Proyecto de aplicacion de lista de compra.",
+                "github": "https://github.com/adil-zero-one/llista-compra.git"
+            }
+        ],
+        "opencode": [
+            {
+                "titulo": "Island Cases",
+                "imagen": "juego.png",
+                "tecnologias": [
+                    "Babylon.js, TypeScript, Node.js, Colyseus, Blender"
+                ],
+                "descripcion": "Proyecto de videjuego utilizando IA.",
+                "github": "https://github.com/RaGiAm91/Proyecto-juegoIA-ISLAND-CASES.git"
+            }
+        ]
+    }
+}

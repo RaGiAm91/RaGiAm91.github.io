@@ -1,0 +1,228 @@
+body {
+    background-color: #F2EDE3;
+    color: #292722;
+    font-family: Arial, sans-serif;
+    padding-bottom: 80px;
+    transition: background-color 0.6s, color 0.6s;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+/* MODO OSCURO */
+
+body.dark-mode {
+    background-color: #222222;
+    color: #F0F0F0;
+}
+
+/* NAVBAR */
+
+.mi-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("reus.jpg");
+    background-size: cover;
+    background-position: center;
+    animation: sticky-parallax-header-move-and-size linear forwards;
+    animation-timeline: scroll();
+    animation-range: 0vh 90vh;
+}
+
+@keyframes sticky-parallax-header-move-and-size {
+    from {
+        background-position: 50% 0;
+        height: 100vh;
+    }
+
+    to {
+        background-position: 50% 100%;
+        height: 10vh;
+    }
+}
+
+body {
+    padding-top: 100vh;
+}
+
+/* TARJETAS DE PROYECTOS */
+
+#contenedor-proyectos {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+#contenedor-proyectos .card {
+    height: 100%;
+    padding: 15px;
+    text-align: center;
+    background-color: #FFFFFF;
+    color: #292722;
+    border: 1px solid #D8D2C7;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#contenedor-proyectos .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+#contenedor-proyectos .card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin: 0 auto 10px auto;
+}
+
+#contenedor-proyectos .card-body img {
+    width: 34px;
+    height: 20px;
+    object-fit: contain;
+}
+
+#contenedor-proyectos .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+#contenedor-proyectos .card-body .btn {
+    margin-top: auto;
+    align-self: center;
+}
+
+body.dark-mode #contenedor-proyectos .card {
+    background-color: #333333;
+    color: #F0F0F0;
+    border-color: #555555;
+}
+
+
+/* CONOCIMIENTOS */
+
+.conocimiento {
+    background-color: #FFFFFF;
+    color: #292722;
+    border: 1px solid #D8D2C7;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.conocimiento h5 {
+    margin-bottom: 20px;
+    color: #263B50;
+}
+
+.conocimiento ul {
+    padding-left: 25px;
+    margin-bottom: 0;
+}
+
+.conocimiento li {
+    margin-bottom: 8px;
+}
+
+.experiencia {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+
+/* CONOCIMIENTOS EN MODO OSCURO */
+
+body.dark-mode .conocimiento {
+    background-color: #333333;
+    color: #F0F0F0;
+    border-color: #555555;
+}
+
+body.dark-mode .conocimiento h5 {
+    color: #F0F0F0;
+}
+
+body.dark-mode .experiencia {
+    background-color: #353535;
+}
+
+/* BOTONES */
+
+.btn-dark {
+    transition: background-color 0.2s, color 0.2s;
+}
+
+body.dark-mode .btn-dark {
+    background-color: #F0F0F0;
+    color: #222222;
+    border-color: #F0F0F0;
+}
+
+body.dark-mode .btn-dark:hover {
+    background-color: #CCCCCC;
+    color: #222222;
+}
+
+/* FOOTER */
+
+.mi-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3rem;
+    padding: 10px;
+    color: #FFFFFF;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("reus.jpg");
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.4);
+
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+
+/* BARRA DE PROGRESO */
+
+html {
+    scroll-timeline: --page-scroll block;
+}
+
+@keyframes grow-progress {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+#progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background-color: rgb(248, 172, 51);
+    transform-origin: left center;
+    z-index: 9000;
+    animation: grow-progress auto linear;
+    animation-timeline: --page-scroll;
+}
+
+body.dark-mode #progress {
+    background-color: rgb(14, 23, 86);
+}
